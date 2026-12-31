@@ -1,13 +1,21 @@
-# Hi, I’m Aarav.
+# Aarav Lamba
 
-Computer Science student at SAU. Learning AI engineering and building interactive web products alongside college.
+**Building things worth opening twice.**
 
-## Selected projects
+First-year Computer Science student at South Asian University. Exploring AI engineering and making interactive web products alongside college.
 
-- [Oddfolio](https://oddfolio-gold.vercel.app/) — Five daily games for curious minds.
-- [SoundLoom](https://soundloom-music.vercel.app/) — Explore artists, albums and musical connections.
-- [GatePass](https://github.com/aaravlamba7/gatepass) — QR-based campus-entry prototype.
+---
 
-## Currently learning
+## Selected work
 
-Python · DSA · Generative AI
+| Project | The idea | Explore |
+| :--- | :--- | :--- |
+| **oddfolio.** | Five daily games for curious minds. | [Play →](https://oddfolio-gold.vercel.app/) |
+| **SoundLoom** | A way to discover artists, albums and the connections between them. | [Explore →](https://soundloom-music.vercel.app/) |
+| **GatePass** | A QR-based campus-entry classroom prototype. | [Repository →](https://github.com/aaravlamba7/gatepass) |
+
+## On my desk
+
+`Python` · `Data structures & algorithms` · `Generative AI`
+
+Learning by building, testing and refining one project at a time.
